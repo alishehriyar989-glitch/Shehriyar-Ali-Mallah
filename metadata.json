@@ -1,0 +1,6 @@
+{
+  "name": "All Remover",
+  "description": "Erase objects from pictures with a single tap, restore backgrounds seamlessly, or replace backgrounds with text prompts or other images using AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
